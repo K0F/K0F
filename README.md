@@ -42,14 +42,6 @@ I build what I need to exist. I am agnostic, hard to hire, self-fueled and socia
 * **[The Observatory](https://xn--peek-h6a.com/observator)** — Continuous monitoring of environmental rhythms and planetary grid frequencies.
 * and more
 
-### Self-hosted on boxC
-
-* **Konzdat** — autonomous weekly samizdat, *The Observatoř*.
-* **Botik** — autonomous Linux monitoring agent with pattern learning.
-* **Klaster** — digitized 1989 samizdat typescript archive.
-* **1938 ABC** — multi-track audio tracker and RF sampler for an interactive installation.
-* **Dnes** — living manual of fleet tools and commands.
-
 ### Support
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/krystofpesek)
